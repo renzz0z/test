@@ -1,0 +1,5 @@
+name: ArrowFix
+main: dev.renso.arrowfix.ArrowFix
+version: 1.0.0
+author: renzz0z
+description: "Plugin sencillo para 'arreglar' flechas (ejemplo)."
